@@ -1,18 +1,16 @@
 module github.com/mikutas/grpc-go-helloworld/greeter_server
 
-go 1.22.7
-
-toolchain go1.23.4
+go 1.26.0
 
 require (
-	google.golang.org/grpc v1.68.0
-	google.golang.org/grpc/examples v0.0.0-20241205121658-645aadf4bdb3
+	google.golang.org/grpc v1.86.0
+	google.golang.org/grpc/examples v0.0.0-20261229072243-93cbd02ef005
 )
 
 require (
-	golang.org/x/net v0.32.0 // indirect
-	golang.org/x/sys v0.28.0 // indirect
-	golang.org/x/text v0.21.0 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20241202173237-19429a94021a // indirect
-	google.golang.org/protobuf v1.35.2 // indirect
+	golang.org/x/net v0.65.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20261221170044-6871568f69e5 // indirect
+	google.golang.org/protobuf v1.36.12 // indirect
 )
